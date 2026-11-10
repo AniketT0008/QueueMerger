@@ -1,5 +1,7 @@
 # QueueMerge
 
+**Hackathon build.**
+
 
 ## Contributors
 
