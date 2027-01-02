@@ -1,6 +1,6 @@
 # QueueMerge
 
-**Team hackathon project.** Our team used AI-generated code to build this prototype.
+**Team hackathon project.**
 
 
 ## Contributors
